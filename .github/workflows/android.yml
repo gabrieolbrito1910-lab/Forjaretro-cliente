@@ -1,0 +1,15 @@
+name: APK Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: write
+
+jobs:
+  android:
+    uses: ./.github/workflows/reusable-build-android-apk.yml
